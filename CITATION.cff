@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use the ICL Research Assistant, please cite it as below."
+title: "ICL Research Assistant"
+type: software
+abstract: >-
+  AI research assistant for the ICL Open Access Book Series Progress in Landslide
+  Research and Technology (P-LRT). It answers questions in 12 languages from the
+  articles of the series, with a citation for every statement.
+authors:
+  - family-names: "Yadav"
+    given-names: "Satyender"
+    affiliation: "Volunteer, Disaster Risk Reduction Unit, Natural Sciences Sector, UNESCO, Paris, France (2026)"
+url: "https://unescodrr.github.io/iclarticles/"
+repository-code: "https://github.com/unescodrr/iclarticles"
+date-released: "2026-11-23"
+keywords: [landslides, retrieval-augmented generation, research assistant, P-LRT, ICL, UNESCO]
+references:
+  - type: article
+    title: "Bridging Science and Practice: A Categorized Keyword Mapping of Landslide Research and Technology"
+    authors:
+      - family-names: "Sato"
+        given-names: "Hiroaki"
+      - family-names: "Yasukawa"
+        given-names: "Soichiro"
+      - family-names: "Sassa"
+        given-names: "Shinji"
+    year: 2025
+    doi: "10.1007/978-3-032-18863-2_11"
